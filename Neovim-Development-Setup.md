@@ -2,7 +2,7 @@
 
 If you are using `mason.nvim` to manage your environment, you can easily install `clang-format-15` by running
 
-```vim
+```
 :MasonInstall clang-format@15.0.7
 ```
 
