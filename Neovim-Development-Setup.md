@@ -8,5 +8,7 @@ If you are using `mason.nvim` to manage your environment, you can easily install
 
 > Note that this will override your `clang-format` version *everywhere*, so if you use `clang-format` for other projects you should follow the instructions below.
 
+***
+
 TODO:
 - [ ] Add documentation for easy installation
